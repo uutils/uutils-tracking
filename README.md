@@ -5,8 +5,9 @@ Common code of the uutils/*-tracking repositories:
 [diffutils](https://github.com/uutils/diffutils-tracking),
 [findutils](https://github.com/uutils/findutils-tracking),
 [grep](https://github.com/uutils/grep-tracking),
-[sed](https://github.com/uutils/sed-tracking) and
-[tar](https://github.com/uutils/tar-tracking).
+[sed](https://github.com/uutils/sed-tracking),
+[tar](https://github.com/uutils/tar-tracking) and
+[util-linux](https://github.com/uutils/util-linux-tracking).
 
 ## Reusable workflow
 
